@@ -1,0 +1,17 @@
+# Level 3 - Task 2 : Votes Analysis
+
+## Objective
+Analyze restaurant voting patterns and their relationship with ratings.
+
+## Tasks Performed
+- Identified restaurants with the highest and lowest number of votes.
+- Calculated the correlation between restaurant votes and aggregate ratings.
+- Visualized the relationship between votes and ratings using scatter plots.
+
+## Libraries Used
+- Pandas
+- Matplotlib
+- Seaborn
+
+## Conclusion
+This analysis helps understand how customer engagement through votes influences restaurant ratings and popularity.
